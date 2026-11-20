@@ -29,7 +29,7 @@ Note:
 
 	The meta escaping of sed command needs a rethink.
 
-	A --word option would be nice.
+	A --word option would be nice.  or maybe new script "wordswap"?
 END
 }
 
