@@ -279,10 +279,10 @@ dump)
 	log "reset PGDATA: $PGDATA"
 
 	export PGHOST=$NEW_PGHOST
-	log "reset PGHOST: PGHOST"
+	log "reset PGHOST: $PGHOST"
 
 	export PGPORT=$NEW_PGPORT
-	log "reset PGPORT: PGPORT"
+	log "reset PGPORT: $PGPORT"
 
 	PATH=$PGHOME/bin:$PATH
 	log "reset PATH: $PATH"
