@@ -1,7 +1,12 @@
 /*
  *  Synopsis:
- *	Remove duplicate lines on stdin and write to stdout.
+ *	Remove duplicate lines of utf text read on stdin and write to stdout.
  *  Note:
+ *	Rename to dedup-line.
+ *
+ *	Ponder option --stat tht writes tab separated record of
+ *	<line-scanned>\t<line-deduped>.
+ *
  *	dedup seems to be about twice as fast as "sort -u", when
  *	LANG=en_US.UTF-8;  otherwise, for LANG=C, "sort -u" about 4 time
  *	faster.
