@@ -34,15 +34,20 @@ func main() {
 	var seen map[string]bool
 
 	put_count := false
+	seen_put_count := false
 
 	argv := os.Args[1:]
 	argc := len(argv)
 	if argc == 1 {
 		arg := argv[0]
 		switch {
-		case arg == "--count":
+		case arg == "--count" || arg == "-c":
+			if seen_put_count {
+				die("option --count: given twice")
+			}
 			put_count = true
-		case arg[0:min(len(arg), 2)] == "--":
+			seen_put_count = true
+		case arg[0:min(len(arg), 1)] == "-":
 			die("unknown option: %s", arg)
 		default:
 			die("unknown cli arg: %s", arg)
