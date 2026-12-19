@@ -62,7 +62,7 @@ leave()
 		chmod --recursive +w $WORK_DIR				||
 			WARN "chmod +w tmp/work failed: exit status=$?"
 		find $WORK_DIR ! -type l -print | xargs chmod +w
-		rm --recursize --force $WORK_DIR			||
+		rm --recursive --force $WORK_DIR			||
 			WARN "rm work tmp failed: exit status=$?"
 	fi
 	cat <<END
