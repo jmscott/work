@@ -29,7 +29,7 @@ func die(format string, args ...interface{}) {
 	fmt.Fprintf(os.Stderr, "dedup: ERROR: " + format + "\n", args...)
 	fmt.Fprintf(
 		os.Stderr,
-		"usage: dedup [--count]\n",
+		"usage: dedup [--count | -c]\n",
 	)
 	os.Exit(1)
 }
